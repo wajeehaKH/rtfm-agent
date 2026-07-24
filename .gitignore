@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+
+.env
+
+.venv/
+venv/
+
+.idea/
+.vscode/
+
+.pytest_cache/
+
+redis-data/
+ollama-data/
+
+.DS_Store

@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+redis>=5.0.0
+ollama
+python-dotenv
+numpy
